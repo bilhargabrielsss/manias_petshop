@@ -1,1 +1,10 @@
 
+.carousel-item img {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+
+nav a {
+  margin-right: 15px;
+}
